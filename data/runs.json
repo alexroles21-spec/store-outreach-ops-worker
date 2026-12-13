@@ -8287,5 +8287,24 @@
     },
     "sourcePage": 435,
     "nextSourcePage": 436
+  },
+  {
+    "startedAt": "2026-12-13T08:10:56.846Z",
+    "finishedAt": "2026-12-13T08:23:12.502Z",
+    "target": 84,
+    "candidateBudget": 504,
+    "discovered": 339,
+    "qualified": 0,
+    "failures": 0,
+    "protectedForms": 0,
+    "queued": 0,
+    "dispatch": {
+      "attempted": 0,
+      "sent": 0,
+      "failed": 0,
+      "skipped": 0
+    },
+    "sourcePage": 436,
+    "nextSourcePage": 437
   }
 ]
